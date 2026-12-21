@@ -39,7 +39,32 @@
           </div>
         </section>
         <div class="sky">
-          <div class="orbit"></div>
+          <div class="orbit" aria-hidden="true">
+            <div class="light"></div>
+            <svg class="rim" viewBox="0 0 600 600" fill="none">
+              <defs>
+                <linearGradient id="ice" x1="0" y1=".9" x2=".6" y2=".1">
+                  <stop stop-color="#96c7ff" stop-opacity="0"/>
+                  <stop offset=".4" stop-color="#adceff" stop-opacity=".34"/>
+                  <stop offset=".7" stop-color="#edf9ff" stop-opacity=".85"/>
+                  <stop offset="1" stop-color="#abcaff" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="pearl" x1="1" y1="0" x2=".12" y2="1">
+                  <stop stop-color="#afd3ff" stop-opacity="0"/>
+                  <stop offset=".6" stop-color="#fff3db" stop-opacity=".65"/>
+                  <stop offset="1" stop-color="#96bdff" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M38 446 A300 300 0 0 1 283 .5" stroke="url(#ice)" stroke-width="1.6"/>
+              <path d="M-10 333 A315 315 0 0 1 210 0" stroke="url(#ice)" stroke-width="1" opacity=".64"/>
+              <path d="M28 240 C42 154 112 61 214 28 C112 72 58 157 28 240Z" fill="url(#ice)" opacity=".38"/>
+              <path d="M600 295 A300 300 0 0 1 296 600" stroke="url(#pearl)" stroke-width="1.5"/>
+              <path d="M563 412 Q515 536 372 578 Q501 534 563 412Z" fill="url(#pearl)" opacity=".27"/>
+            </svg>
+          </div>
+          <div class="motes" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
           <div class="stars" aria-hidden="true">
             <svg viewBox="0 0 680 640" fill="#ffd481">
               <g transform="translate(229 228) scale(0.761)">

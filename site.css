@@ -257,12 +257,135 @@ aside {
   width: 96%;
   aspect-ratio: 1;
   border-radius: 100%;
-  background: #8399e40e;
-  box-shadow:
-    inset 0 0 70px #a7bef51a,
-    0 0 0 1px #beceff33;
+  pointer-events: none;
   z-index: -2;
   max-width: 66svh;
+}
+.rim,
+.light,
+.motes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.rim {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.light {
+  inset: -10%;
+  background:
+    radial-gradient(
+      ellipse 43% 33% at 42% 64%,
+      #ffc37570,
+      #ff975338 49%,
+      transparent 96%
+    ),
+    radial-gradient(ellipse 24% 27% at 25% 28%, #aacfff24, transparent),
+    radial-gradient(ellipse 23% 28% at 76% 68%, #ffdaa31a, transparent);
+}
+.rim {
+  opacity: 0.62;
+}
+.motes {
+  z-index: 1;
+  container-type: inline-size;
+}
+.motes i {
+  position: absolute;
+  left: var(--x);
+  top: 0;
+  width: var(--d);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff1d8;
+  filter: blur(var(--blur));
+  opacity: 0.4;
+  transform: translateY(var(--y));
+}
+.motes i:nth-child(1) {
+  --x: 9%;
+  --y: 32cqw;
+  --d: 1.45cqw;
+  --blur: 2px;
+  --t: 33s;
+  --delay: -12s;
+}
+.motes i:nth-child(2) {
+  --x: 22%;
+  --y: 75cqw;
+  --d: 2.3cqw;
+  --blur: 4px;
+  --t: 41s;
+  --delay: -30s;
+}
+.motes i:nth-child(3) {
+  --x: 26%;
+  --y: 14cqw;
+  --d: 0.8cqw;
+  --blur: 1px;
+  --t: 29s;
+  --delay: -5s;
+}
+.motes i:nth-child(4) {
+  --x: 76%;
+  --y: 65cqw;
+  --d: 1.5cqw;
+  --blur: 3px;
+  --t: 38s;
+  --delay: -26s;
+}
+.motes i:nth-child(5) {
+  --x: 83%;
+  --y: 38cqw;
+  --d: 1cqw;
+  --blur: 1px;
+  --t: 31s;
+  --delay: -14s;
+}
+.motes i:nth-child(6) {
+  --x: 95%;
+  --y: 18cqw;
+  --d: 2.2cqw;
+  --blur: 4px;
+  --t: 44s;
+  --delay: -10s;
+}
+.motes i:nth-child(7) {
+  --x: 14%;
+  --y: 55cqw;
+  --d: 0.7cqw;
+  --blur: 1px;
+  --t: 27s;
+  --delay: -18s;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .motes i {
+    animation: drift var(--t) linear var(--delay) infinite;
+  }
+}
+@keyframes drift {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  20% {
+    transform: translate(1.5cqw, 18cqw);
+    opacity: 0.46;
+  }
+  48% {
+    transform: translate(-1.6cqw, 43cqw);
+    opacity: 0.28;
+  }
+  77% {
+    transform: translate(0.8cqw, 69cqw);
+    opacity: 0.51;
+  }
+  100% {
+    transform: translate(-1cqw, 90cqw);
+    opacity: 0;
+  }
 }
 @font-face {
   font-family: "Share Tech";
