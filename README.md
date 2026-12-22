@@ -16,6 +16,10 @@ What does Santa do all night? **Overnight Camera** shows it to you. You will hav
 - **Gap filler**: a still stretch from just before the cut is played back and forth and re-stamped with the gap's times. Interruptions such as a call, the app going to the background or a crash are filled the same way.
 - **Timeline**: an `AVMutableComposition` of segments and fillers, with composition time equal to wall-clock time and no re-encode.
 
+## THIS is the app you want
+
+There is a slew of uncool novelty apps that superimpose animated Santas or AI-generated stuff on your living room. Or you DIY a neat trick with your home security camera. This means dealing with the obvious timestamp gaps, or manual video editing, or risk uploading footage of your home to the cloud. **Overnight Camera** delivers a single, "uncut" overnight recording without you so much as lifting two fingers (you do need one finger to Pause and Resume). **Overnight Camera** looks like a plain recorder, producing an unpausable all-night CCTV feed with a real wall-clock timestamp. A hidden pause lets parents step in and set out the presents. The app automatically backdates the cut around motion and fills the gap with looped, re-stamped still frames from before. **No AI, no CGI, everything staying on your phone**. The magic is watching the presents appear on an unbroken timeline. Because **Real Santa** is *fast!*
+
 ## Feature requests
 
 Email support@jumpermcp.dev
